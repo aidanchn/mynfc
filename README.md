@@ -1,5 +1,13 @@
 # mynfc
-This repository contains the files for my NFC card
+This card contains a cool pattern on the back (a nod to my online username on other sites) as well as my name on the front. The card is sized to a credit card and the name font/location is the standard for a credit card. I did this so it may fit in my pocket easily and look normal. I plan to put my personal site linked, my GitHub, and other project links. I might also include my email, phone number, and other contact information.
+## BOM
+Total price: $16.08
+| Designator | Footprint | Quantity | Value | LCSC | Part # |
+| --- | --- | --- | --- | --- | --- |
+| C1 | 0603 | 1 | 220n |
+| D1 | 0805	| 1	| LED |
+| R1 | 0603 | 1 | 47 |
+| U1 | NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm | 1 | NT3H2111W0FHKH | C710403 |
 
 ## Images
 Front 3D Model
